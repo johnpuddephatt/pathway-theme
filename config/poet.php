@@ -159,6 +159,39 @@ return [
                 'plural' => 'Press releases',
             ],
         ],
+        'case_study' => [
+            'enter_title_here' => 'Enter case study title',
+            'menu_icon' => 'dashicons-portfolio',
+            'supports' => [
+                'title',
+                'editor',
+                'excerpt',
+                'author',
+                'revisions',
+                'thumbnail',
+            ],
+            'show_in_rest' => true,
+            'has_archive' => false,
+            'labels' => [
+                'singular' => 'Case study',
+                'plural' => 'Case studies',
+            ],
+            'rewrite' => [
+                'slug' => 'case-studies',
+            ],
+            'admin_cols' => [
+                'type' => [
+                    'title' => 'Type',
+                    'meta_key' => '_type',
+                ],
+            ],
+            'admin_filters' => [
+                'type' => [
+                    'title' => 'All types',
+                    'meta_key' => '_type',
+                ],
+            ],
+        ],
         'person' => [
             'enter_title_here' => 'Enter person’s name',
             'menu_icon' => 'dashicons-networking',
